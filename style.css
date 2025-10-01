@@ -1,0 +1,91 @@
+/* Center everything on screen */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Calculator box */
+.calculator {
+  background: #2c2c2c;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  width: 320px;
+}
+
+/* Display box */
+#display {
+  width: 100%;
+  height: 70px;
+  font-size: 28px;
+  text-align: right;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  background: #111;
+  color: #0f0;
+  box-shadow: inset 0 0 5px #000;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Button style */
+.btn {
+  height: 65px;
+  font-size: 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #444;
+  color: white;
+  transition: 0.2s;
+}
+
+/* Hover effect */
+.btn:hover {
+  background: #666;
+  transform: scale(1.05);
+}
+
+/* Equal button (highlighted) */
+.equal {
+  grid-row: span 2;
+  background: #ff5722;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.equal:hover {
+  background: #e64a19;
+}
+
+/* Zero button (wide) */
+.zero {
+  grid-column: span 2;
+}
+
+/* Special buttons */
+.btn:nth-child(1), /* Clear */
+.btn:nth-child(2),
+.btn:nth-child(3),
+.btn:nth-child(4) {
+  background: #5555ff;
+}
+
+.btn:nth-child(1):hover,
+.btn:nth-child(2):hover,
+.btn:nth-child(3):hover,
+.btn:nth-child(4):hover {
+  background: #3333cc;
+}
